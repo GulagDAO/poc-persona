@@ -1,0 +1,10 @@
+{
+  "frontend/src/App.tsx": "Main application component that handles authentication flow, profile setup, and persona creation routing with dark theme provider.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for all backend operations including user profile management, persona creation, and confirmation.",
+  "frontend/src/components/Header.tsx": "Application header with Gulag DAO branding, user profile display, and logout functionality.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright and caffeine.ai attribution.",
+  "frontend/src/components/LoginScreen.tsx": "Full-screen login interface with Gulag DAO branding, feature highlights, and Internet Identity authentication.",
+  "frontend/src/components/ProfileSetup.tsx": "User profile setup form for capturing user name on first login.",
+  "frontend/src/pages/PersonaCreation.tsx": "Main persona creation page with form for new personas and detailed confirmation summary showing all three wallet IDs (Gulag, Payok, ICP), balances, and metadata with visual registration success indicators.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for Gulag DAO dark metallic theme with cyan (primary) and gold (accent) colors."
+}
